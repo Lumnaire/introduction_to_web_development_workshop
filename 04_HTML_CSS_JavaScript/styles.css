@@ -1,0 +1,48 @@
+/* General */
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    margin: 20px;
+    color: #333;
+}
+
+h1 {
+    color: darkgreen;
+}
+
+h2 {
+    color: darkblue;
+}
+
+/* Sections */
+section {
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin-bottom: 15px;
+    background-color: #f9f9f9;
+}
+
+/* Form */
+input,
+textarea {
+    border: 1px solid #ccc;
+    padding: 5px;
+    width: 200px;
+}
+
+button {
+    background-color: darkgreen;
+    color: white;
+    padding: 6px 12px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: green;
+}
+
+/* Toggle background */
+body.light-blue {
+    background-color: lightblue;
+}

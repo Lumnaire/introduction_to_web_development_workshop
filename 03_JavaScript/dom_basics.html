@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple JS Example</title>
+</head>
+
+<body>
+    <h1>Welcome!</h1>
+    <button onclick="changeTitle()">Click Me</button>
+    <p class="title-class" id="title">This is the initial text.</p>
+
+    <button onclick="changeBg()">Change Background</button>
+    <script>
+        // Function to change the text of the title paragraph
+        function changeTitle() {
+            document.getElementById('title').innerHTML = "You clicked the button!";
+            document.getElementsByClassName('title-class')[1].style.color = "blue";
+            document.getElementsByTagName('body')[0].style.backgroundColor = "lightblue";
+        }
+
+        function changeBg() {
+            document.querySelector('body').style.backgroundColor = "lightgreen";
+        }
+    </script>
+    <!--  document.getElementById -->
+    <!-- document.getElementByClassName -->
+    <!--  document.getElementsByTagName -->
+    <!-- document.querySelector -->
+</body>
+
+</html>

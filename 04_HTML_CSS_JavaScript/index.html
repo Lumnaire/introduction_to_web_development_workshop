@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Resume</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Header Section -->
+    <header>
+        <h1>John Doe</h1>
+        <p>🌟 Aspiring Web Developer | Lifelong Learner 🌟</p>
+        <button onclick="toggleBackground()">Toggle Background</button>
+    </header>
+
+    <!-- About Me -->
+    <section>
+        <h2>About Me</h2>
+        <img src="mycat.jpg" alt="My Profile Picture" width="300">
+        <p>Hello! I’m <strong>John Doe</strong>. I am learning web development and I enjoy creating simple, fun
+            websites. 🚀</p>
+    </section>
+
+    <!-- Skills -->
+    <section>
+        <h2>My Skills</h2>
+        <ul>
+            <li>HTML & CSS</li>
+            <li>JavaScript Basics</li>
+            <li>Problem Solving 🧩</li>
+        </ul>
+    </section>
+
+    <!-- Hobbies -->
+    <section>
+        <h2>My Hobbies</h2>
+        <ol>
+            <li>Reading 📚</li>
+            <li>Gaming 🎮</li>
+            <li>Drawing ✏️</li>
+        </ol>
+    </section>
+
+    <!-- Quote -->
+    <section>
+        <h2>Favorite Quote</h2>
+        <blockquote>
+            “The best way to predict the future is to create it.” – Abraham Lincoln
+        </blockquote>
+    </section>
+
+    <!-- Contact -->
+    <section>
+        <h2>Contact Me</h2>
+        <form id="contactForm">
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" required><br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message" rows="4" required></textarea><br><br>
+
+            <button type="button" onclick="submitForm()">Send Message</button>
+        </form>
+        <p id="formResponse"></p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <hr>
+        <p>&copy; 2025 John Doe</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
